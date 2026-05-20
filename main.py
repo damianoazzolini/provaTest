@@ -46,7 +46,7 @@ def main():
         Product("Cappello", 15.0, 2)
     ]
     total = calculate_order_total(order, promo_code="SAVE10", is_vip=True)
-    print(f"Total order cost: {total:.2f} euro")
+    print(f"Total order cost: euro {total:.2f}")
 
 if __name__ == "__main__":
     main()
